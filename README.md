@@ -10,7 +10,7 @@ Currently serving as a Student Mentor at Siraj & Perach, and a recent graduate o
 
 ---
 
-### 🛠️ Tech Stack & Skills
+## 🧠 Technical Skills
 
 *   **Programming Languages:** C++, C, Python, Java, x86 Assembly, SQL
 *   **Systems & Networking:** Linux Internals, TCP/IP, UDP, Raw Sockets, STOMP Protocol, IDS Architecture, Strict Memory Management (RAII, Smart Pointers)
